@@ -1,0 +1,43 @@
+name: mingli_app
+description: 命理阁 - Chinese Metaphysics App
+version: 1.0.0+1
+publish_to: 'none'
+
+environment:
+  sdk: ^3.7.0
+  flutter: ^3.41.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: any
+
+  # Routing
+  go_router: any
+
+  # Networking
+  dio: any
+
+  # UI
+  fl_chart: any
+  shimmer: any
+
+  # Storage
+  shared_preferences: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/icons/
+    - assets/images/tarot/
+    - assets/data/
